@@ -1,0 +1,19 @@
+{
+  "id": "oeis-a324236",
+  "title": "Alternating ratios in the partition-weighted ordered set partitions of OEIS A324236",
+  "statement": "Let $p(k)$ count the integer partitions of $k$, and put $f(x)=\\sum_{k\\ge1}p(k)x^k/k!$. Define $a(n)$ for $n\\ge0$ by $\\sum_{n\\ge0}a(n)x^n/n!=1/(1-f(x))$. Write $r$ for the unique positive real solution of $f(r)=1$ and $d=1/r$.\nProve or disprove that $a(n+1)>d(n+1)a(n)$ for every odd positive integer $n$, while $d(n+1)a(n)>a(n+1)$ for every even integer $n\\ge2$.",
+  "why_open": "Md. Rad Sarar Anando posed these two strict inequalities in the comments on OEIS A324236 on 17 December 2026. Revision 42 identifies the root defining d. I found no earlier proof in the entry or the literature I searched. I have a new locally verified Lean proof ready for review if the problem is registered.",
+  "references": [
+    "https://oeis.org/A324236",
+    "https://oeis.org/history?seq=A324236"
+  ],
+  "fields": [
+    "Combinatorics",
+    "Sequences & Series"
+  ],
+  "authors": [
+    "Md. Rad Sarar Anando"
+  ],
+  "year": 2026,
+  "proposer": "Alex-Bouchet"
+}
