@@ -1,0 +1,2 @@
+oma: cs cwcode-23-8-6: evidence/cs/cwcode-23-8-6/Alex-Bouchet-1
+cs-check cwcode-23-8-6: refused: answer.txt: no improvement: valid, 77 words, not more than 77 for d=8, n=23. Not judged by this program: the upper-bound side (a proof that no larger object exists, with an exact certificate) is not checked here
